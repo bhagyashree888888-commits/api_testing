@@ -8,42 +8,6 @@
 	},
 	"item": [
 		{
-			"name": "all countries info",
-			"request": {
-				"auth": {
-					"type": "noauth"
-				},
-				"method": "DELETE",
-				"header": [],
-				"body": {
-					"mode": "raw",
-					"raw": "{\r\n  \"isLite\": true,\r\n  \"pager\": {\r\n    \"page\": 1,\r\n    \"size\": 10\r\n  }\r\n}",
-					"options": {
-						"raw": {
-							"language": "json"
-						}
-					}
-				},
-				"url": {
-					"raw": "https://apihero-api.quixtools.com/api/v1/store/deleteProduct/productId",
-					"protocol": "https",
-					"host": [
-						"apihero-api",
-						"quixtools",
-						"com"
-					],
-					"path": [
-						"api",
-						"v1",
-						"store",
-						"deleteProduct",
-						"productId"
-					]
-				}
-			},
-			"response": []
-		},
-		{
 			"name": "countries",
 			"request": {
 				"method": "GET",
@@ -61,14 +25,6 @@
 		},
 		{
 			"name": "categories store",
-			"request": {
-				"method": "GET",
-				"header": []
-			},
-			"response": []
-		},
-		{
-			"name": "New Request",
 			"request": {
 				"method": "GET",
 				"header": []
