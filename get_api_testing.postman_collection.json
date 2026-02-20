@@ -1,0 +1,79 @@
+{
+	"info": {
+		"_postman_id": "f991a835-4ae4-4505-aed4-f3edf09e4e31",
+		"name": "get_api_testing",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "52573764",
+		"_collection_link": "https://patilb2304-3944520.postman.co/workspace/0c97e2e6-03a0-4534-8348-9b240543476d/collection/52573764-f991a835-4ae4-4505-aed4-f3edf09e4e31?action=share&source=collection_link&creator=52573764"
+	},
+	"item": [
+		{
+			"name": "all countries info",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"isLite\": true,\r\n  \"pager\": {\r\n    \"page\": 1,\r\n    \"size\": 10\r\n  }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://apihero-api.quixtools.com/api/v1/store/deleteProduct/productId",
+					"protocol": "https",
+					"host": [
+						"apihero-api",
+						"quixtools",
+						"com"
+					],
+					"path": [
+						"api",
+						"v1",
+						"store",
+						"deleteProduct",
+						"productId"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "countries",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "countries with code",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "categories store",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
